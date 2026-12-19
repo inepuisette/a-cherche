@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeux de cartes</title>
+<style>
+  :root {
+    --fond: #ffffff;
+    --texte: #1a1a1a;
+    --discret: #666666;
+    --trait: #d8d8d8;
+    --lien: #1a1a1a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fond: #161616;
+      --texte: #eeeeee;
+      --discret: #9a9a9a;
+      --trait: #333333;
+      --lien: #eeeeee;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 112.5%; }
+  body {
+    margin: 0;
+    background: var(--fond);
+    color: var(--texte);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 6rem;
+  }
+  h1 {
+    font-size: 2.6rem;
+    line-height: 1.1;
+    font-weight: 700;
+    margin: 0 0 1.5rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+    line-height: 1.2;
+    font-weight: 700;
+    margin: 0 0 .3rem;
+  }
+  p { margin: 0 0 1rem; }
+  .intro { margin-bottom: 3.5rem; }
+  .projet {
+    border-top: 1px solid var(--trait);
+    padding: 1.8rem 0 1.2rem;
+  }
+  .equipe {
+    color: var(--discret);
+    margin-bottom: .8rem;
+  }
+  a {
+    color: var(--lien);
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--texte); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Jeux de cartes</h1>
+
+  <div class="intro">
+    <p>Voici les quatre jeux de cartes réalisés par les étudiant·es.<br> Chaque projet est à télécharger au format PDF.</p>
+    <p>Texte de présentation.</p>
+  </div>
+
+  <section class="projet">
+    <h2>Jeu de cartes 1</h2>
+    <p class="equipe">Camille Le Maitre, Charlotte Poux, Marianne Randriamanana, Gabrielle Nadeau</p>
+    <p><a href="pdf/jeu-de-cartes-1.pdf" download>Télécharger le PDF</a></p>
+  </section>
+
+  <section class="projet">
+    <h2>Jeu de cartes 2</h2>
+    <p class="equipe">Hélène Herbuel, Angelle Van Couwelaar, Sophie Chabrières, Morgane Magliulo</p>
+    <p><a href="pdf/jeu-de-cartes-2.pdf" download>Télécharger le PDF</a></p>
+  </section>
+
+  <section class="projet">
+    <h2>Jeu de cartes 3</h2>
+    <p class="equipe">Thibault Renou, Laura Loncar, Leïla Neau, Agathe Berthier</p>
+    <p><a href="pdf/jeu-de-cartes-3.pdf" download>Télécharger le PDF</a></p>
+  </section>
+
+  <section class="projet">
+    <h2>Jeu de cartes 4</h2>
+    <p class="equipe">Sixtine Graff, Mélanie Thongmanivong, Léon Martin, Lauréline Fournier</p>
+    <p><a href="pdf/jeu-de-cartes-4.pdf" download>Télécharger le PDF</a></p>
+  </section>
+
+</main>
+</body>
+</html>
